@@ -1,1 +1,1 @@
-<h>Information about the state of California</h>
+<h>California</h>
