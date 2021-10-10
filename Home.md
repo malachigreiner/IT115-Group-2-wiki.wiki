@@ -1,6 +1,8 @@
-## Welcome to the IT115-Group-2 wiki!
+# Welcome to the IT115-Group-2 wiki!
 
-This wiki has the list of 5 states cities information. 
+* The purpose of the wiki is to provide some facts to 5 different states around the country.
+
+## Table of Contents:
 
 ### [Florida](https://github.com/malachigreiner/IT115-Group-2-wiki/wiki/Florida)
 
