@@ -1,2 +1,4 @@
-<h1> Seattle </h1>
-<p> City of Technology!</p>
+# Seattle 
+## City of Technology
+
+Seattle is becoming a hub for technology and its booming. 
