@@ -23,9 +23,10 @@ https://www.executech.com/wp-content/uploads/2020/04/Top-Tech-Companies-Seattle.
 * Is one of the wealthiest as well as socially liberal states.
 
 ## Geography Facts
-* Is bounded by:  [ ] The Canadian province of British Columbia to the North
-- [ ] The U.S. states of Idaho to the east and Oregon to the South, 
-- [ ] and the Pacific Ocean to the west.                                  
+* Is bounded by: 
+   - [ ] The Canadian province of British Columbia to the North
+   - [ ] The U.S. states of Idaho to the east and Oregon to the South, 
+   - [ ] and the Pacific Ocean to the west.                                  
 * leading role in trade with Alasa, Canada and countries of the Pacific Rim.
 
 ## Government
