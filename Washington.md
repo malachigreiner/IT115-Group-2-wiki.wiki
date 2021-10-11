@@ -52,3 +52,7 @@ https://www.executech.com/wp-content/uploads/2020/04/Top-Tech-Companies-Seattle.
 * Space Needle
 * North Cascades National Park
 * Museum of Pop Culture
+
+- [ ] North
+- [ ] South
+- [ ] East
