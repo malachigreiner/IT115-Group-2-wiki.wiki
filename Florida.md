@@ -35,8 +35,9 @@ wiki page by Chris Navoczynski
 
 ## Want more facts? Visit some of these sites
 * [Florida History in 10 mins.](https://www.youtube.com/watch?v=YM3-J0EFxD0)
-* [Florida State Information](https://www.50states.com/florida.htm)
 * [Visit Florida](https://www.visitflorida.com/travel-ideas/articles/10-florida-facts/)
+* [Florida State Information](https://www.50states.com/florida.htm)
+
 
 
 
