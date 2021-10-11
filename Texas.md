@@ -5,7 +5,7 @@
 * Capital: Austin
 * Statehood: 29th State - 1845
 * Nickname: The Lone Star State
-* Population: 29,000,000 40 of 50
+* Population: 29,000,000
 
 ## History Facts
 *  Six flags have flown over Texas
