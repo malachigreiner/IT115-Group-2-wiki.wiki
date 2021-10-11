@@ -10,6 +10,8 @@
 
 ### [Hawaii](https://github.com/malachigreiner/IT115-Group-2-wiki/wiki/Hawaii)
 
+### [Linh's Page](https://github.com/malachigreiner/IT115-Group-2-wiki/wiki/Linh's-page)
+
 ### [Washington](https://github.com/malachigreiner/IT115-Group-2-wiki/wiki/Washington)
 
-### [Linh's Page](https://github.com/malachigreiner/IT115-Group-2-wiki/wiki/Linh's-page)
+
